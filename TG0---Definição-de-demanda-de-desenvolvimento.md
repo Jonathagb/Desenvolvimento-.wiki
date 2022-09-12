@@ -2,8 +2,6 @@ Jonatha Gouveia Braga  –  31800394
 Eduardo Bispo Felizardo  –  32214316
 Matheus Leal Leone  –  32231301
 
-# TG0 - Definição de demanda de desenvolvimento
-
 Software: Ar condicionado
 
 # 1 – O problema ou oportunidade percebida.
